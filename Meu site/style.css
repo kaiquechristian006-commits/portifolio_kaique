@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    --cor-principal: #222;
+    --cor-secundaria: #fff;
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eee8d9;
+    color: #333;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+
+body:not(.home) #cabeçalho {
+    background: var(--cor-principal);
+    color: var(--cor-secundaria);
+    padding: 15px 20px 20px;
+}
+
+body:not(.home) #area_cabeçalho {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px;
+    grid-template-areas:
+        "escudo nome vazio"
+        "menu menu menu";
+    align-items: center;
+    gap: 15px;
+}
+
+body:not(.home) #area_cabeçalho > img {
+    grid-area: escudo;
+    width: 100px;
+    max-height: 100px;
+    object-fit: contain;
+    justify-self: start;
+}
+
+body:not(.home) #area_cabeçalho > t {
+    grid-area: nome;
+    font-size: 34px;
+    font-weight: bold;
+    text-align: center;
+}
+
+body:not(.home) #area_menu {
+    grid-area: menu;
+    background: #0002;
+    padding: 14px;
+    border-radius: 10px;
+    line-height: 2.5;
+}
+
+#area_menu a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px;
+    transition: 0.2s;
+}
+
+#area_menu a:hover {
+    background: #ffffff30;
+    border-radius: 6px;
+    text-decoration: underline;
+}
+
+
+body:not(.home) > #cabeçalho > #area_cabeçalho > p,
+body:not(.home) > #cabeçalho > p {
+    display: block;
+    width: 100%;
+    margin: 35px auto;
+    text-align: center;
+}
+
+body:not(.home) h2 {
+    margin: 25px auto 18px;
+    color: var(--cor-principal);
+    font-size: 26px;
+}
+
+body:not(.home) p img {
+    display: block;
+    width: 220px;
+    max-width: 85%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 12px;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px #0003;
+}
+
+body:not(.home) h4 {
+    max-width: 750px;
+    margin: 15px auto 40px;
+    padding: 0 20px;
+    font-size: 17px;
+    line-height: 1.7;
+    font-weight: normal;
+    color: #444;
+}
+
+
+.athletico {
+    --cor-principal: #c90019;
+    --cor-secundaria: white;
+}
+
+.galo {
+    --cor-principal: #111;
+    --cor-secundaria: white;
+}
+
+.bahia {
+    --cor-principal: #0756a5;
+    --cor-secundaria: white;
+}
+
+.botafogo {
+    --cor-principal: #111;
+    --cor-secundaria: white;
+}
+
+.chape {
+    --cor-principal: #087b39;
+    --cor-secundaria: white;
+}
+
+.corinthians {
+    --cor-principal: #171717;
+    --cor-secundaria: white;
+}
+
+.coritiba {
+    --cor-principal: #08783b;
+    --cor-secundaria: white;
+}
+
+.cruzeiro {
+    --cor-principal: #0756bd;
+    --cor-secundaria: white;
+}
+
+.flamengo {
+    --cor-principal: #b90018;
+    --cor-secundaria: white;
+}
+
+.fluminense {
+    --cor-principal: #790d36;
+    --cor-secundaria: white;
+}
+
+.gremio {
+    --cor-principal: #075b9b;
+    --cor-secundaria: white;
+}
+
+.inter {
+    --cor-principal: #c90019;
+    --cor-secundaria: white;
+}
+
+.mirassol {
+    --cor-principal: #d6a900;
+    --cor-secundaria: #111;
+}
+
+.palmeiras {
+    --cor-principal: #08733c;
+    --cor-secundaria: white;
+}
+
+.bragantino {
+    --cor-principal: #c90019;
+    --cor-secundaria: white;
+}
+
+.remo {
+    --cor-principal: #0756a5;
+    --cor-secundaria: white;
+}
+
+.santos {
+    --cor-principal: #171717;
+    --cor-secundaria: white;
+}
+
+.saopaulo {
+    --cor-principal: #d00020;
+    --cor-secundaria: white;
+}
+
+.vasco {
+    --cor-principal: #171717;
+    --cor-secundaria: white;
+}
+
+.vitoria {
+    --cor-principal: #c90019;
+    --cor-secundaria: white;
+}
+
+
+.home {
+    background: #eee8d9;
+}
+
+.home #cabeçalho {
+    background: #315c45;
+    padding: 20px;
+}
+
+.home #area_cabeçalho {
+    display: block;
+    min-height: auto;
+}
+
+.home #area_cabeçalho img {
+    position: static;
+    display: block;
+    width: min(600px, 90%);
+    max-height: none;
+    margin: 0 auto;
+}
+
+.home #area_menu {
+    background: #244936;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 2.5;
+}
+
+.home h1 {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #315c45;
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.home > img {
+    display: block;
+    width: min(800px, 90%);
+    height: auto;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #0003;
+}
+
+
+@media (max-width: 600px) {
+
+    body:not(.home) #area_cabeçalho {
+        grid-template-columns: 75px 1fr 75px;
+    }
+
+    body:not(.home) #area_cabeçalho > img {
+        width: 70px;
+    }
+
+    body:not(.home) #area_cabeçalho > t {
+        font-size: 24px;
+    }
+
+    #area_menu a {
+        font-size: 12px;
+    }
+
+    body:not(.home) h2 {
+        font-size: 22px;
+    }
+
+    body:not(.home) h4 {
+        font-size: 15px;
+    }
+
+    .home h1 {
+        font-size: 23px;
+    }
+}
